@@ -40,5 +40,4 @@ Thumbs.db
 Generated data (uncomment if needed)
 # ================================
 data/
-storage/
 test/
